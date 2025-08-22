@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Agendamento - Barbeiro</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Agendamento de Corte de Cabelo</h1>
+
+  <form id="bookingForm">
+        <div class="row">
+          <label>Nome</label>
+          <input type="text" name="name" required />
+        </div>
+        <div class="row">
+          <label>Telefone</label>
+          <input type="tel" name="phone" required />
+        </div>
+        <div class="row">
+          <label>Data</label>
+          <input type="date" name="date" required />
+        </div>
+        <div class="row">
+          <label>Hora</label>
+          <input type="time" name="time" required />
+        </div>
+        <div class="row">
+          <label>Serviço</label>
+          <select name="service" required>
+            <option value="Corte">Corte</option>
+            <option value="Barba">Barba</option>
+            <option value="Corte+Barba">Corte + Barba</option>
+          </select>
+        </div>
+        <div class="row">
+          <label>Profissional</label>
+          <select name="professional" id="professionalSelect" required>
+            <option value="">Carregando...</option>
+          </select>
+        </div>
+        <button type="submit">Agendar</button>
+      </form>
+
+      <h2>Próximos agendamentos</h2>
+  <ul id="bookings"></ul>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
